@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="survey-header">
+        <h1>User Experience Survey</h1>
+        <p>Help us improve our services by sharing your valuable feedback</p>
+      </header>
+
+      <main class="survey-main">
+        <form class="survey-form">
+          <!-- Personal Information Section -->
+          <section class="form-section">
+            <h2>Personal Information</h2>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Full Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your full name"
+                  required />
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email address"
+                  required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="age">Age *</label>
+                <input
+                  type="number"
+                  id="age"
+                  name="age"
+                  placeholder="Enter your age"
+                  min="13"
+                  max="120"
+                  required />
+              </div>
+
+              <div class="form-field">
+                <label for="role">User Role *</label>
+                <select id="role" name="role" required>
+                  <option value="">Select your role</option>
+                  <option value="student">Student</option>
+                  <option value="professional">Professional</option>
+                  <option value="freelancer">Freelancer</option>
+                  <option value="entrepreneur">Entrepreneur</option>
+                  <option value="retired">Retired</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <!-- Feedback Section -->
+          <section class="form-section">
+            <h2>Your Feedback</h2>
+
+            <div class="form-field">
+              <label for="feedback"
+                >Please share your experience with us *</label
+              >
+              <textarea
+                id="feedback"
+                name="feedback"
+                placeholder="Tell us about your experience, suggestions, or any issues you encountered..."
+                rows="6"
+                required></textarea>
+            </div>
+          </section>
+
+          <!-- Recommendation Section -->
+          <section class="form-section">
+            <h2>Recommendation</h2>
+
+            <div class="form-field">
+              <label>Would you recommend our service to others? *</label>
+              <div class="radio-group">
+                <div class="radio-option">
+                  <input
+                    type="radio"
+                    id="recommend-yes"
+                    name="recommendation"
+                    value="yes"
+                    required />
+                  <label for="recommend-yes">Yes, definitely</label>
+                </div>
+                <div class="radio-option">
+                  <input
+                    type="radio"
+                    id="recommend-maybe"
+                    name="recommendation"
+                    value="maybe" />
+                  <label for="recommend-maybe">Maybe</label>
+                </div>
+                <div class="radio-option">
+                  <input
+                    type="radio"
+                    id="recommend-no"
+                    name="recommendation"
+                    value="no" />
+                  <label for="recommend-no">No, probably not</label>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Skills Section -->
+          <section class="form-section">
+            <h2>Skills & Interests</h2>
+
+            <div class="form-field">
+              <label
+                >What skills are you interested in? (Select all that
+                apply)</label
+              >
+              <div class="checkbox-group">
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    id="skill-web"
+                    name="skills"
+                    value="web-development" />
+                  <label for="skill-web">Web Development</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    id="skill-mobile"
+                    name="skills"
+                    value="mobile-development" />
+                  <label for="skill-mobile">Mobile Development</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    id="skill-design"
+                    name="skills"
+                    value="design" />
+                  <label for="skill-design">UI/UX Design</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    id="skill-data"
+                    name="skills"
+                    value="data-science" />
+                  <label for="skill-data">Data Science</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    id="skill-ai"
+                    name="skills"
+                    value="artificial-intelligence" />
+                  <label for="skill-ai">Artificial Intelligence</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    id="skill-cybersecurity"
+                    name="skills"
+                    value="cybersecurity" />
+                  <label for="skill-cybersecurity">Cybersecurity</label>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Submit Section -->
+          <section class="form-section">
+            <div class="submit-section">
+              <button type="submit" class="submit-btn">Submit Survey</button>
+              <p class="form-note">* Required fields</p>
+            </div>
+          </section>
+        </form>
+
+        <footer class="survey-footer">
+          <p>
+            &copy; KHKR innovators tech solutions pvt ltd. All rights reserved.
+          </p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
